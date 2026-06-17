@@ -1,2 +1,2 @@
-# Js
-A code repo for JavaScript
+# JS_Project
+Project based on JavaScript
