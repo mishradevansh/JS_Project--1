@@ -1,1 +1,0 @@
-console.log("Is git is working properly?")
