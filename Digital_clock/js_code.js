@@ -6,7 +6,7 @@ setInterval(function(){
 }, 1000);}
 
 
-// // --------------METHOD 2-----------------------
+// --------------METHOD 2-----------------------
 // {const clock = document.getElementById('clock');
 // setInterval(function(){
 //     let date = new Date();
